@@ -1,0 +1,4 @@
+--no-index
+--only-binary=:all:
+numpy==1.26.4 ; python_version == "3.9"
+opencv-python-headless==4.8.1.78 ; python_version == "3.9"
