@@ -16,8 +16,8 @@
         }
     ],
     "license": "Copyright (c) Splunk, 2023-2025",
-    "app_version": "1.0.1",
-    "utctime_updated": "2023-07-26T17:12:22.159968Z",
+    "app_version": "1.0.2",
+    "utctime_updated": "2026-12-30T05:51:55.397696Z",
     "package_name": "phantom_qrcode",
     "main_module": "qrcode_connector.py",
     "min_phantom_version": "5.3.2.88192",
