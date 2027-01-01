@@ -89,7 +89,7 @@ class QrCodeConnector(BaseConnector):
                 action_result.add_data({"output": data})
             else:
                 self.debug_print("Error reading QR code")
-        except:
+        except BaseException:
             return self.set_status(phantom.APP_ERROR, "Unable to read file")
         # Add a dictionary that is made up of the most important values from data into the summary
 
