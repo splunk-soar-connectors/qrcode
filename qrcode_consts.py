@@ -1,4 +1,4 @@
-# File: qrcode_consts.py
+# This source file is qrcode_consts.py.
 #
 # Copyright (c) Splunk, 2023-2025
 #

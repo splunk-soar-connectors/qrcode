@@ -1,4 +1,4 @@
-# File: qrcode_connector.py
+# This source file is qrcode_connector.py.
 #
 # Copyright (c) Splunk, 2023-2025
 #
@@ -28,7 +28,6 @@ from phantom.action_result import ActionResult
 from phantom.base_connector import BaseConnector
 
 # Usage of the consts file is recommended
-# from qrcode_consts import *
 
 
 class RetVal(tuple):
@@ -50,8 +49,6 @@ class QrCodeConnector(BaseConnector):
         action_result = self.add_action_result(ActionResult(dict(param)))
 
         # Return success
-        # self.save_progress("Test Connectivity Passed")
-        # return action_result.set_status(phantom.APP_SUCCESS)
 
         self.debug_print("Test connectivity finished.")
         # For now return Error with a message, in case of success we don't set the message, but use the summary
