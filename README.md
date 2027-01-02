@@ -1,10 +1,10 @@
 # QR Code
 
-Publisher: Splunk Community \
-Connector Version: 1.0.2 \
-Product Vendor: OpenCV \
-Product Name: OpenCV \
-Minimum Product Version: 5.3.2.88192
+Publisher: Splunk Community <br>
+Connector Version: 1.0.2 <br>
+Product Vendor: OpenCV <br>
+Product Name: OpenCV <br>
+Minimum Product Version: 7.0.0
 
 Extract Data from QR Codes
 
@@ -14,14 +14,14 @@ Extract Data from QR Codes
 
 ### Supported Actions
 
-[test connectivity](#action-test-connectivity) - Validate the asset configuration for connectivity using supplied configuration \
+[test connectivity](#action-test-connectivity) - Validate the asset configuration for connectivity using supplied configuration <br>
 [decode qr code](#action-decode-qr-code) - Decodes a PNG containing a QR code
 
 ## action: 'test connectivity'
 
 Validate the asset configuration for connectivity using supplied configuration
 
-Type: **test** \
+Type: **test** <br>
 Read only: **True**
 
 #### Action Parameters
@@ -36,7 +36,7 @@ No Output
 
 Decodes a PNG containing a QR code
 
-Type: **generic** \
+Type: **generic** <br>
 Read only: **False**
 
 #### Action Parameters
@@ -60,7 +60,7 @@ ______________________________________________________________________
 
 Auto-generated Splunk SOAR Connector documentation.
 
-Copyright 2025 Splunk Inc.
+Copyright 2027 Splunk Inc.
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
