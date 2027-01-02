@@ -1,7 +1,7 @@
 # QR Code
 
 Publisher: Splunk Community <br>
-Connector Version: 1.0.2 <br>
+Connector Version: 2.0.0 <br>
 Product Vendor: OpenCV <br>
 Product Name: OpenCV <br>
 Minimum Product Version: 7.0.0
